@@ -1,0 +1,18 @@
+RUMA PLANNER
+
+1. Ekstrak folder rumaplanner.
+2. Pastikan PHP 8.0+ terpasang dengan ekstensi pdo_sqlite dan fileinfo.
+3. Buka terminal/CMD pada folder ini.
+4. Jalankan:  php -S localhost:8080 router.php
+5. Buka browser: http://localhost:8080
+
+DATABASE
+- SQLite, dibuat otomatis di database/ruma_planner.db saat pertama kali dibuka.
+- Database lama otomatis di-upgrade. File database.sql (MySQL), jika ada, tidak dipakai aplikasi.
+
+AKUN
+- Dari localhost (mode demo): admin/admin123, operator/operator123, pemilik/pemilik123, budi/client123.
+- Di server publik: password dibuat acak, lihat database/INITIAL_CREDENTIALS.txt, lalu ganti & hapus file itu.
+- Ganti password lewat menu "Ganti Password" di sidebar staff.
+
+Lihat README.md untuk alur status, kebijakan pembatalan/refund, dan catatan keamanan.

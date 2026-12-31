@@ -1,0 +1,22 @@
+# Ruma Planner — pengaman dasar untuk Apache/XAMPP
+Options -Indexes
+
+<FilesMatch "\.(db|db-wal|db-shm|sqlite|sql|md|txt|log|env|ini|bak)$">
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+</FilesMatch>
+
+<FilesMatch "^\.">
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+</FilesMatch>

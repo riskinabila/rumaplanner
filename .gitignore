@@ -1,0 +1,16 @@
+# Database & kredensial (jangan pernah di-upload)
+database/*.db
+database/*.db-*
+database/INITIAL_CREDENTIALS.txt
+
+# File upload dari pengguna
+assets/uploads/pembayaran/*
+!assets/uploads/pembayaran/bukti_dp_demo*.jpg
+!assets/uploads/pembayaran/.gitkeep
+assets/uploads/vendor/*
+!assets/uploads/vendor/.gitkeep
+
+# Sistem
+.DS_Store
+Thumbs.db
+*.log
